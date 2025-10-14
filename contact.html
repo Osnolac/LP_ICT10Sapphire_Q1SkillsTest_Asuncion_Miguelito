@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Krusty Krab - Contacts</title>
+    <style>
+        nav {
+            background-color: rgb(27, 95, 27);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        body {
+            background:url(bikinibottomsponjgebbo.webp);
+            background-size: cover;
+        }
+        #bannerthing {
+            background-color: rgb(188, 188, 223);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+            color: rgb(161, 0, 0);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            box-shadow: 2px 2px 10px black;
+        }
+        .col-md-4 {
+            background-color: rgb(231, 233, 113);
+            border-radius: 10px;
+            text-align: center;
+            width: 31%;
+            padding: 10px;
+            margin-top: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            box-shadow: 2px 2px 10px black;
+            border-bottom: solid rgb(118, 119, 59) 7px;
+        }
+        #infostuf {
+            align-items: center;
+            padding: 5px;
+        }
+        .specInfo {
+            font-size: 16px;
+        }
+        #timethingy {
+            background-color: rgb(95, 65, 9);
+            padding: 20px;
+            margin: 12px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            color: rgb(255, 255, 255);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            box-shadow: 2px 2px 10px black;
+            text-align: center;
+            border-top:solid white 3px;
+            
+        }
+    </style>
+
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🐚 Krusty Krab</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ordering_form.html">Order Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+   
+    <div class="container">
+        <div class="header text-center" id="bannerthing">
+            <i class="fas fa-utensils restaurant-icon fa-2x"></i>
+            <div id="title" class="display-4 fw-bold"></div>
+            <div id="caption" class="fs-5 mt-2"></div>
+        </div>
+    <div class="container" id="infostuf">
+        <div class="row">
+            <div class="container col-md-4">
+                <i class="fa fa-home fa-3x"></i>
+                <h3>Our Location</h3><br>
+                    <pre id="address" class="specInfo"></pre>
+            </div>
+
+            <div class="container col-md-4">
+                <i class="fa fa-phone fa-3x"></i>
+                <h3>Phone Numbers</h3><br>
+                    <pre id="phone" class="specInfo"></pre>
+                    
+            </div>
+
+            <div class="container col-md-4">
+                <i class="fa fa-envelope fa-3x"></i>
+                <h3>Email Address</h3><br>
+                    <pre id="email" class="specInfo"></pre>
+            </div>
+        </div>
+    </div>
+
+    <div class="opening-hours" id="timethingy">
+            <i class ="fas fa-clock me-2"></i>
+            <span id="openingHours"></span>
+        </div>
+
+    <script type="py" src="main3.py"></script>
+</body>
+</html>
